@@ -1,0 +1,5 @@
+# Dependencies for darkhostt.py
+pyTelegramBotAPI
+Flask
+psutil
+requests
