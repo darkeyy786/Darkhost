@@ -104,7 +104,7 @@ def keep_alive():
     print("🌐 Flask Keep-Alive server started.")
 
 # --- Configuration ---
-TOKEN = os.getenv('TELEGRAM_BOT_TOKEN', '8921360955:AAE96J_tUYdbLeSpI4qL_-ySMVIUzpvLOFA)
+TOKEN = os.getenv('TELEGRAM_BOT_TOKEN', '8921360955:AAE96J_tUYdbLeSpI4qL_-ySMVIUzpvLOFA')
 OWNER_ID = int(os.getenv('OWNER_ID', '8273971897'))
 ADMIN_ID = int(os.getenv('ADMIN_ID', '8273971897'))
 YOUR_USERNAME = os.getenv('BOT_USERNAME', '@DarkLucero')
