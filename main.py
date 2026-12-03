@@ -105,10 +105,10 @@ def keep_alive():
 
 # --- Configuration ---
 TOKEN = os.getenv('TELEGRAM_BOT_TOKEN', '8921360955:AAE96J_tUYdbLeSpI4qL_-ySMVIUzpvLOFA)
-OWNER_ID = int(os.getenv('OWNER_ID', '5464634575'))
-ADMIN_ID = int(os.getenv('ADMIN_ID', '54646345759'))
-YOUR_USERNAME = os.getenv('BOT_USERNAME', '@Darkeyy0')
-UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL', 'https://t.me/+P8G7AqQFn1ZiNjk1')
+OWNER_ID = int(os.getenv('OWNER_ID', '8273971897'))
+ADMIN_ID = int(os.getenv('ADMIN_ID', '8273971897'))
+YOUR_USERNAME = os.getenv('BOT_USERNAME', '@DarkLucero')
+UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL', 'https://t.me/+zRKRPFxzanVlZjI1')
 
 # Enhanced folder setup
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
